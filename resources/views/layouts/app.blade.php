@@ -14,13 +14,16 @@
   <link rel="icon" type="image/png" href="{{ asset('assets/images/favicon.ico') }}">
 
   <!-- Local Third-Party Libraries (100% Offline Compatible) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="{{ asset('assets/libs/bootstrap/css/bootstrap.min.css') }}">
-  <link rel="stylesheet" href="{{ asset('assets/libs/bootstrap-icons/bootstrap-icons.css') }}">
-  <link rel="stylesheet" href="{{ asset('assets/libs/apexcharts/apexcharts.css') }}">
-  <link rel="stylesheet" href="{{ asset('assets/libs/flatpickr/flatpickr.min.css') }}">
+  <link rel="stylesheet" href="{{ asset('assets/libs/bootstrap-icons/bootstrap-icons.min.css') }}">
+  <link rel="stylesheet" href="{{ asset('assets/libs/apexcharts/apexcharts.min.css') }}" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="{{ asset('assets/libs/flatpickr/flatpickr.min.css') }}" media="print" onload="this.media='all'">
 
   <!-- Main Design System & Custom Stylesheet -->
-  <link rel="stylesheet" href="{{ asset('assets/css/main.css') }}">
+  <link rel="stylesheet" href="{{ asset('assets/css/main.min.css') }}">
   @stack('styles')
 </head>
 
@@ -47,6 +50,12 @@
             <a href="{{ route('dashboard') }}" class="sidebar-menu-link {{ request()->routeIs('dashboard') ? 'active' : '' }}" id="menu-overview" title="Overview">
               <i class="bi bi-grid-fill"></i>
               <span>Dashboard</span>
+            </a>
+          </li>
+          <li class="sidebar-menu-item">
+            <a href="{{ route('pertemuan14') }}" class="sidebar-menu-link {{ request()->routeIs('pertemuan14') ? 'active' : '' }}" id="menu-pertemuan14" title="Pertemuan 14">
+              <i class="bi bi-speedometer2"></i>
+              <span>Pertemuan 14</span>
             </a>
           </li>
         </ul>
@@ -105,7 +114,7 @@
 
     <!-- Sidebar Profile Card (Dynamic Footer) -->
     <div class="sidebar-profile">
-      <img src="{{ asset('assets/images/avatar.png') }}" alt="Administrator" class="sidebar-profile-img"
+      <img src="{{ asset('assets/images/avatar.webp') }}" alt="Administrator" class="sidebar-profile-img"
         onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=256&auto=format&fit=crop'">
       <div class="sidebar-profile-info">
         <div class="sidebar-profile-name">Administrator</div>
@@ -172,7 +181,7 @@
         </button>
         <div class="dropdown">
           <button class="navbar-action-btn dropdown-toggle" type="button" data-bs-toggle="dropdown"
-            aria-expanded="false" id="btn-notifications" data-bs-auto-close="outside">
+            aria-expanded="false" id="btn-notifications" data-bs-auto-close="outside" aria-label="Notifikasi">
             <i class="bi bi-bell"></i>
             <span class="navbar-action-badge"></span>
           </button>
@@ -224,7 +233,7 @@
         <div class="dropdown ms-2">
           <button class="navbar-profile-btn dropdown-toggle" type="button" data-bs-toggle="dropdown"
             aria-expanded="false" id="profile-dropdown">
-            <img src="{{ asset('assets/images/avatar.png') }}" alt="Profile Image" class="navbar-profile-img">
+            <img src="{{ asset('assets/images/avatar.webp') }}" alt="Profile Image" class="navbar-profile-img">
             <span class="navbar-profile-name d-none d-md-inline">Administrator</span>
             <i class="bi bi-chevron-down navbar-profile-caret"></i>
           </button>
@@ -274,12 +283,12 @@
          ========================================== -->
 
   <!-- Local Third-Party Libraries Script dependencies -->
-  <script src="{{ asset('assets/libs/bootstrap/js/bootstrap.bundle.min.js') }}"></script>
-  <script src="{{ asset('assets/libs/apexcharts/apexcharts.min.js') }}"></script>
-  <script src="{{ asset('assets/libs/flatpickr/flatpickr.min.js') }}"></script>
+  <script src="{{ asset('assets/libs/bootstrap/js/bootstrap.bundle.min.js') }}" defer></script>
+  <script src="{{ asset('assets/libs/apexcharts/apexcharts.min.js') }}" defer></script>
+  <script src="{{ asset('assets/libs/flatpickr/flatpickr.min.js') }}" defer></script>
 
   <!-- Local dashboard interactions controller -->
-  <script src="{{ asset('assets/js/dashboard.js') }}"></script>
+  <script src="{{ asset('assets/js/dashboard.min.js') }}" defer></script>
   @stack('scripts')
 </body>
 

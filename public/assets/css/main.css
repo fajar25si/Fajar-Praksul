@@ -45,7 +45,6 @@
    1. Google Fonts CDN Import (Plus Jakarta Sans)
 --------------------------------------------------------------------- */
 
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
 
 /* ---------------------------------------------------------------------
    2. Design System Variables
@@ -63,7 +62,7 @@
     --brand-lime-translucent: rgba(180, 241, 5, 0.15);
     
     --text-main: #0B130F;             /* Dark headers, main labels */
-    --text-muted-green: #6C7E75;      /* Secondary labels, muted details */
+    --text-muted-green: #52635A;      /* Secondary labels, muted details */
     --text-sidebar-muted: #879A91;    /* Sidebar inactive link labels */
     
     --card-background: #FFFFFF;
@@ -3185,3 +3184,10 @@ span.flatpickr-weekday {
 
 
 
+
+/* perbaikan kontras warna dan ukuran tombol (hasil lighthouse) */
+.trend-up { color: #15803d; }
+.trend-down { color: #dc2626; }
+.alert-green-date { color: #a8bdb3; }
+.transaction-amount.text-success { color: #146c43 !important; }
+.navbar-search-btn { min-width: 24px; min-height: 24px; justify-content: center; }
